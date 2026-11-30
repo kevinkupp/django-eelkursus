@@ -1,0 +1,8 @@
+<h1>All books</h1>
+<ul>
+  {% for book in mybooks %}
+    <li>{{ book.pealkiri }} — {{ book.autor }}</li>
+  {% empty %}
+    <li>No books found.</li>
+  {% endfor %}
+</ul>

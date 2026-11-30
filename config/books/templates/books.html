@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        {% for book in books %}
+            {% if book.seisund == 'saadaval'%}
+                <li>
+                    <h1>{{ book.pealkiri }}</h2>
+                    <p><strong>autor:</strong> {{ book.autor }}</p>
+                    <p><strong>seisund:</strong> {{ book.seisund }}</p>
+                </li>
+            {% else %}
+                <h1>{{ book.pealkiri }}</h1>
+                <p><strong>autor:</strong> {{ book.autor }}</p>
+                <p><strong>seisund:</strong> {{ book.seisund }}</p>
+            {% endif %}
+        {% endfor %}
+    </ul>
+</body>
+</html>
